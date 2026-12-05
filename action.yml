@@ -26,11 +26,11 @@ inputs:
   fixer-version:
     description: 'PHP-CS-Fixer release tag (phar) to use'
     required: false
-    default: 'v3.7.0'
+    default: 'v3.15.1'
   php-version:
     description: 'PHP version to install via shivammathur/setup-php (e.g. "7.4", "8.2"). PHP-CS-Fixer 3.x requires PHP 7.4+.'
     required: false
-    default: '7.4'
+    default: '8.2'
   changed-only:
     description: 'Only lint files changed in the current event (true / false). When false, run a full scan of the path.'
     required: false
