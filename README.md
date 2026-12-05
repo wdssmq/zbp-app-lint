@@ -4,7 +4,7 @@
 
 ## 使用
 
-· **仓库内有「zbp-app-template」文件夹，内置完整配置文件可供参考使用，包括打包应用为 `.zba` 文件**
+· **仓库内有「[zbp-app-template](zbp-app-template "zbp-app-template")」文件夹，内置完整配置文件可供参考使用，包括打包应用为 `.zba` 文件**
 
 ```yaml
 jobs:
@@ -20,11 +20,11 @@ jobs:
 ```yaml
       - uses: wdssmq/zbp-app-lint@v1
         with:
-          path: 'live2d2'        # 要检查的目录（相对仓库根），默认 '.'
-          mode: 'check'          # 'check'（默认）或 'fix'
-          eslint: 'true'         # 是否运行 ESLint
-          php: 'true'            # 是否运行 PHP-CS-Fixer
-          fixer-version: 'v3.7.0'  # php-cs-fixer phar 版本
+          path: 'live2d2'           # 要检查的目录（相对仓库根），默认 '.'
+          mode: 'check'             # 'check'（默认）或 'fix'
+          eslint: 'true'            # 是否运行 ESLint
+          php: 'true'               # 是否运行 PHP-CS-Fixer
+          fixer-version: 'v3.15.1'  # php-cs-fixer phar 版本
 ```
 
 全量扫描整个 `path` 目录（关闭增量）：
@@ -44,8 +44,8 @@ jobs:
 | `mode`          | `check`  | `check`：仅检查，发现问题输出 diff 并使 action 失败；`fix`：自动修复，改动留在工作区        |
 | `eslint`        | `true`   | 是否运行 ESLint                                                                             |
 | `php`           | `true`   | 是否运行 PHP-CS-Fixer                                                                       |
-| `fixer-version` | `v3.7.0` | php-cs-fixer phar 的 GitHub Release tag                                                     |
-| `php-version`   | `7.4`    | 通过 [shivammathur/setup-php@v2](https://github.com/shivammathur/setup-php) 安装的 PHP 版本 |
+| `fixer-version` | `v3.15.1` | php-cs-fixer phar 的 GitHub Release tag                                                     |
+| `php-version`   | `8.2`    | 通过 [shivammathur/setup-php@v2](https://github.com/shivammathur/setup-php) 安装的 PHP 版本 |
 | `changed-only`  | `true`   | 仅检查/修复本次事件中变更的 PHP/JS 文件；设 `false` 走全量扫描（见「增量模式」）            |
 
 ## Outputs
